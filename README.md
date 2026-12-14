@@ -30,6 +30,8 @@ This repo is my final project for the **AI Product Management Certification**. E
 ### M6 · Prove the AI Feature Is Worth Keeping
 - **Final presentation**, `final-presentation.html`. Built in the **Final Project Deliverables Builder** from the files above, then committed here. Submit this repo's URL and the presentation (its GitHub Pages link or the file) on the learning platform.
 
+- Final Presentation link: [View the final presentation](https://shaikhadil32.github.io/juno-pm/final-presentation.html)
+
 ---
 
 ## Repo structure
